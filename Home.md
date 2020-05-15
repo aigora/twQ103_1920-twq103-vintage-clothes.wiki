@@ -1,6 +1,11 @@
-## Vintage-clothes
+# Vintage-clothes
 ![Logo](C:\Users\María\Downloads\Logo.png)
 Nuestro proyecto consiste en un portal de compraventa de ropa vintage online. Debido a la gran demanda de estos productos y a la falta de estos portales en la red, hemos considerado crear uno para que estos productos puedan ser accesibles no solo a través de tiendas físicas de las grandes ciudades.
-# Funciones del programa
-Como usuario de nuestro programa puedes realizar bastantes acciones:
-
+## Funciones del programa
+Como usuario de nuestro programa puedes realizar bastantes acciones, como:
+* Registrarse como usuario.
+* Iniciar sesión.
+* Consultar nuestro catálogo de productos.
+* En el caso de estar registrado como usuario de nuestra plataforma también podrá:
+  * Comprar todos los artículos disponibles de nuestro catálogo.
+  * Vender tus propios artículos que serán agregados a nuestro catálogo.
