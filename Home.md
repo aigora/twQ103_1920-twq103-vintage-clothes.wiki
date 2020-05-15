@@ -9,3 +9,5 @@ Como usuario de nuestro programa puedes realizar bastantes acciones, como:
 * En el caso de estar registrado como usuario de nuestra plataforma también podrá:
   * Comprar todos los artículos disponibles de nuestro catálogo.
   * Vender tus propios artículos que serán agregados a nuestro catálogo.
+## Modo de uso
+1.
