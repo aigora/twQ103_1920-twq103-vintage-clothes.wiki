@@ -1,2 +1,2 @@
 ## Vintage-clothes
-![/Users/María/Downloads/Logo.png]
+![GitHub Logo](/images/logo.png)
