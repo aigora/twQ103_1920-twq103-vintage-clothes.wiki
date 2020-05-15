@@ -1,2 +1,2 @@
 ## Vintage-clothes
-![GitHub Logo](/images/logo.png)
+![Logo](/images/logo.png)
