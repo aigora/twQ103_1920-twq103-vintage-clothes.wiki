@@ -1,2 +1,2 @@
 ## Vintage-clothes
-![Logo](/images/logo.png)
+![Logo](C:\Users\María\Downloads\Logo.png)
