@@ -12,4 +12,4 @@ Como usuario de nuestro programa puedes realizar bastantes acciones, como:
   * Vender tus propios artículos que serán agregados a nuestro catálogo.
 ## Modo de uso
 1. Al iniciar, nuestro programa le aparecerá un cartel de Vintage-clothes seguido de un menú compuesto de cuatro opciones. Registrarse como usuario, iniciar sesión, consultar nuestro catálogo y por último salr de nuestro programa. 
-![Captura de pantalla_1
+![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(2).png)
