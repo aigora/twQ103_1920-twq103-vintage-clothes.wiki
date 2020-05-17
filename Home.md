@@ -27,5 +27,10 @@ Como usuario de nuestro programa puedes realizar bastantes acciones, como:
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(12).png)
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(13).png)
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(15).png)
-6. Si al entrar escogemos la opción de iniciar sesión, le pedirá nombre de usuario y contraseña en el caso de que sean incorrectos se lo volverá a pedir.
+6. Si al entrar escogemos la opción de iniciar sesión, le pedirá nombre de usuario y contraseña en el caso de que sean incorrectos se lo volverá a pedir. Una vez haya iniciado sesión correctamente le devuelve el mismo menú que aparecía una vez te habías registrado correctamente, exactamente con el mismo funcionamiento y las mismas opciones.
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(14).png)
+7. Si al entrar al programa elegimos la opción tres, es decir, la de consultar catálogo, nos preguntará si queremos ver ropa de hombre o de mujer. Una vez hayamos escogido un género nos mostrará todas las opciones disponibles. 
+![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(16).png)
+![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(17).png)
+8. Como podemos ver en las capturas de pantalla una vez finalizado el proceso de la opción seleccionada, le retorna al menú otra vez por lo que nuestro programa les permite moverse de opciones una vez estén finalizadas. Por último nos queda la opción de salir, esta se debe realizar una vez acaben todas nuestras acciones dentro del programa, y acabará con un hasta pronto.
+![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(18).png)
