@@ -14,3 +14,6 @@ Como usuario de nuestro programa puedes realizar bastantes acciones, como:
 1. Al iniciar, nuestro programa le aparecerá un cartel de Vintage-clothes seguido de un menú compuesto de cuatro opciones. Registrarse como usuario, iniciar sesión, consultar nuestro catálogo y por último salr de nuestro programa. 
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(2).png)
 2. Si seleccionamos la primera opción nos pide un nombre de usuario, el nombre, los apellidos, y una contraseña para registrarnos. En caso de que el nombre de usuario ya se haya escogido antes se lo notificará, haciendo que vuelva a repetirlo hasta que escoja uno no existente. La contraseña ha de tener más de 8 caracteres al igual que en el caso del nombre de usuario se lo notificará y tendrá que introducir una nueva contraseña que cumpla estas condiciones. 
+![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(4).png)
+3. Cuando este proceso haya finalizado correctamente, le saldrá un mensaje diciendo que se ha registrado correctamente y que habrá inicado sesión. Posteriormente, le saldrá un mensaje diciendo que seleccione una opción si quiere comprar un artículo o si vender un artículo o si quiere salir de esta opción.
+
