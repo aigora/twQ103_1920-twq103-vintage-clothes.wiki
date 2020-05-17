@@ -26,4 +26,6 @@ Como usuario de nuestro programa puedes realizar bastantes acciones, como:
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(11).png)
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(12).png)
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(13).png)
+![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(15).png)
 6. Si al entrar escogemos la opción de iniciar sesión, le pedirá nombre de usuario y contraseña en el caso de que sean incorrectos se lo volverá a pedir.
+![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(14).png)
