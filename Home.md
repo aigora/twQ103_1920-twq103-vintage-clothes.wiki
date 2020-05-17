@@ -11,4 +11,5 @@ Como usuario de nuestro programa puedes realizar bastantes acciones, como:
   * Comprar todos los artículos disponibles de nuestro catálogo.
   * Vender tus propios artículos que serán agregados a nuestro catálogo.
 ## Modo de uso
-1.
+1. Al iniciar, nuestro programa le aparecerá un cartel de Vintage-clothes seguido de un menú compuesto de cuatro opciones. Registrarse como usuario, iniciar sesión, consultar nuestro catálogo y por último salr de nuestro programa. 
+![Captura de pantalla_1
