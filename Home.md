@@ -10,6 +10,8 @@ Como usuario de nuestro programa puedes realizar bastantes acciones, como:
 * En el caso de estar registrado como usuario de nuestra plataforma también podrá:
   * Comprar todos los artículos disponibles de nuestro catálogo.
   * Vender tus propios artículos que serán agregados a nuestro catálogo.
+## Diagrama de flujo
+![Diagrama de flujo](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/DiagramaDeFlujo.png)
 ## Modo de uso
 1. Al iniciar, nuestro programa le aparecerá un cartel de Vintage-clothes seguido de un menú compuesto de cuatro opciones. Registrarse como usuario, iniciar sesión, consultar nuestro catálogo y por último salr de nuestro programa. 
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(2).png)
@@ -34,5 +36,3 @@ Como usuario de nuestro programa puedes realizar bastantes acciones, como:
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(17).png)
 8. Como podemos ver en las capturas de pantalla una vez finalizado el proceso de la opción seleccionada, le retorna al menú otra vez por lo que nuestro programa les permite moverse de opciones una vez estén finalizadas. Por último nos queda la opción de salir, esta se debe realizar una vez acaben todas nuestras acciones dentro del programa, y acabará con un hasta pronto.
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(18).png)
-## Diagrama de flujo
-![Diagrama de flujo](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/DiagramaDeFlujo.png)
