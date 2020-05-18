@@ -27,7 +27,7 @@ Como usuario de nuestro programa puedes realizar bastantes acciones, como:
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(12).png)
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(13).png)
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(15).png)
-6. Si al entrar escogemos la opción de iniciar sesión, le pedirá nombre de usuario y contraseña en el caso de que sean incorrectos se lo volverá a pedir. Una vez haya iniciado sesión correctamente le devuelve el mismo menú que aparecía una vez te habías registrado correctamente, exactamente con el mismo funcionamiento y las mismas opciones.
+6. Si al entrar escogemos la opción de iniciar sesión, le pedirá nombre de usuario y contraseña, en el caso de que sean incorrectos se lo volverá a pedir. Una vez haya iniciado sesión correctamente le devuelve el mismo menú que aparecía una vez te habías registrado correctamente, exactamente con el mismo funcionamiento y las mismas opciones.
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(14).png)
 7. Si al entrar al programa elegimos la opción tres, es decir, la de consultar catálogo, nos preguntará si queremos ver ropa de hombre o de mujer. Una vez hayamos escogido un género nos mostrará todas las opciones disponibles. 
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(16).png)
