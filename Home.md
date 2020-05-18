@@ -34,5 +34,5 @@ Como usuario de nuestro programa puedes realizar bastantes acciones, como:
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(17).png)
 8. Como podemos ver en las capturas de pantalla una vez finalizado el proceso de la opción seleccionada, le retorna al menú otra vez por lo que nuestro programa les permite moverse de opciones una vez estén finalizadas. Por último nos queda la opción de salir, esta se debe realizar una vez acaben todas nuestras acciones dentro del programa, y acabará con un hasta pronto.
 ![Captura de pantalla](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/Captura%20de%20pantalla%20(18).png)
-##Diagrama de flujo
+## Diagrama de flujo
 ![Diagrama de flujo](https://github.com/aigora/twQ103_1920-twq103-vintage-clothes/blob/master/DiagramaDeFlujo.png)
